@@ -1,0 +1,2 @@
+First shift, x^6 y^3, ascending powers of u: [2, 42, 102, 70, -12, -24, -4]
+Second shift, x^7 y^5 u^10: -30
