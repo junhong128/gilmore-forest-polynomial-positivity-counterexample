@@ -1,0 +1,1 @@
+Leading 5 by 5 Hankel matrix, order-three minors with a negative coefficient: 24 of 100

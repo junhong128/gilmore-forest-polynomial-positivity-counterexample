@@ -27,6 +27,14 @@ $$
 2+42u+102u^2+70u^3-12u^4-24u^5-4u^6.
 $$
 
+## Which finite test fails?
+
+Gilmore reports a 5 × 5 check following the conjecture. In the usual leading Hankel matrix with indices 0 through 4, the entries range from P₀ to P₈. The minor above lies inside that matrix and uses only P₁ through P₅. By contrast, the first five rows of the underlying coefficient triangle stop at P₄. The description alone does not tell us which entries and minors the author tested.
+
+[corner.py](corner.py) generates rows by the recurrence b(n,j) = b(n−1,j−1) + (2n−j−2)b(n−1,j), with b(1,1) = 1 and missing entries zero. This follows by substitution in the factorial formula. It expands all 100 order-three minors in that leading Hankel matrix at the specialization above. Exactly **24** have a negative coefficient. The leading order-three principal minor itself has none. In this count a minor and its transpose are separate choices of row and column sets.
+
+A related question is [Sokal, Conjecture 6.4 with Gilmore](https://arxiv.org/pdf/2105.05583#page=47). Its q-dependent row entries and diagonal weight vary together. Here the shift of γ varies while the other shifts are fixed at zero. The calculation does not decide that two-variable conjecture.
+
 ## A family that survives deleting initial terms
 
 Set y = 1. Choose $M\ge 2$, $k\ge 2M$ and $c=k+1-2M$. In the determinant of $(P_{c+i+j})_{0\le i,j\le M}$ consider $x^{k+M}u^{\binom k2}$. All column indices are positive. Strict convexity of the triangular-number weight forces the only contributing multiset of indices to be one k and M copies of one.
